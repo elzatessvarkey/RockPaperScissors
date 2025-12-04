@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-align: center; /* to make everything on screen in center */
+}
+
+/* heading styling */
+h1{
+    background-color: #001d3d;
+    color: #e5e5e5;
+    height: 5rem;
+    line-height: 5rem;
+}
+
+/* images styling and hover properties */
+.choices {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 5rem;
+}
+
+.choice {
+    height: 165px;
+    width: 165px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.choice:hover {
+    cursor: pointer;
+    background-color: #0b345f;
+}
+
+img {
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* score board styling */
+
+.score-board {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 4rem;
+    gap: 8rem;
+    font-size: 1.8rem;
+    color: #001d3d;
+}
+
+#playerScore,
+#computerScore {
+    font-size: 4rem;
+}
+
+.msg-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 4rem;
+}
+
+#msg {
+    font-size: 2rem;
+    background-color: #001d3d;
+    color: #e5e5e5;
+    display: inline;
+    padding: 1rem;
+    border-radius: 1.5rem;
+    font-weight: bold;
+}
+
+/* reset button styling */
+
+.reset-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2rem;
+}
+
+#reset {
+    font-size: 1rem;
+    background-color: #001d3d;
+    color: #e5e5e5;
+    padding: 0.5rem 1rem;
+    border-radius: 0.8rem;
+    border: none;
+    cursor: pointer;
+}
+
+#reset:hover {
+    background-color: #0b345f;
+}
